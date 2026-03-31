@@ -1,0 +1,3 @@
+﻿  Decompress .cpp
+D:\MSA\Fall 2025\Algorithm & Data struc\Huffman\Huffman decompress\Huffman decompress\Decompress .cpp(154,62): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  Huffman decompress.vcxproj -> D:\MSA\Fall 2025\Algorithm & Data struc\Huffman\Huffman decompress\x64\Debug\Huffman decompress.exe
