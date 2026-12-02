@@ -1,0 +1,20 @@
+# Visual Studio build output
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exe
+*.tlog
+*.log
+*.recipe
+*.vcxproj.user
+.vs/
+
+# Files written when running the program
+Compressed.txt
+metadata.txt
+extention.txt
+restored.*

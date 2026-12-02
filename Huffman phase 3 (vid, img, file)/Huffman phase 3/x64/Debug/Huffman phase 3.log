@@ -1,6 +1,0 @@
-﻿  Phase 3 comp.cpp
-D:\MSA\Fall 2025\Algorithm & Data struc\Huffman\Huffman phase 3\Huffman phase 3\Phase 3 comp.cpp(164,16): warning C4244: 'initializing': conversion from 'std::streamoff' to 'int', possible loss of data
-D:\MSA\Fall 2025\Algorithm & Data struc\Huffman\Huffman phase 3\Huffman phase 3\Phase 3 comp.cpp(208,26): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
-D:\MSA\Fall 2025\Algorithm & Data struc\Huffman\Huffman phase 3\Huffman phase 3\Phase 3 comp.cpp(264,16): warning C4244: 'initializing': conversion from 'std::streamoff' to 'int', possible loss of data
-D:\MSA\Fall 2025\Algorithm & Data struc\Huffman\Huffman phase 3\Huffman phase 3\Phase 3 comp.cpp(288,17): warning C4244: 'initializing': conversion from 'std::streamoff' to 'int', possible loss of data
-  Huffman phase 3.vcxproj -> D:\MSA\Fall 2025\Algorithm & Data struc\Huffman\Huffman phase 3\x64\Debug\Huffman phase 3.exe
